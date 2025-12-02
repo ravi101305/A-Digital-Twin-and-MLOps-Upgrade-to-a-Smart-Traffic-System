@@ -1,0 +1,167 @@
+# ----- Python -----
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# C extensions
+*.so
+
+# Distribution / packaging
+build/
+dist/
+eggs/
+*.egg-info/
+.eggs/
+pip-wheel-metadata/
+*.egg
+
+# Installer logs
+pip-log.txt
+pip-delete-this-directory.txt
+
+# Unit test / coverage
+.coverage
+.coverage.*
+.cache
+nosetests.xml
+coverage.xml
+*.cover
+*.py,cover
+.hypothesis/
+.pytest_cache/
+
+# Translations
+*.mo
+*.pot
+
+# Virtual environments
+venv/
+venv.bak/
+ENV/
+env/
+.venv/
+myvenv/
+venv\
+
+# PyBuilder
+.pybuilder/
+target/
+
+# ----- IDEs / Editors -----
+.vscode/
+.idea/
+*.sublime-workspace
+*.sublime-project
+.history/
+
+# JetBrains
+.idea/
+*.iml
+
+# VS Code settings
+.vscode/
+
+# Mac / Windows
+.DS_Store
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+# ----- Secrets / env -----
+.env
+.env.*
+.secrets/
+credentials.json
+secret.key
+
+# ----- Jupyter -----
+.ipynb_checkpoints/
+
+# Notebook checkpoints, outputs
+.ipynb_checkpoints
+
+# ----- Build artifacts -----
+*.log
+*.out
+*.err
+*.pid
+
+# ----- OneDrive / Windows specific -----
+~*\n
+# OneDrive temporary files
+~$*
+~$*.*
+
+# ----- Project-specific / repo paths -----
+# Data and raw inputs
+data/raw/
+data/processed/
+data/synthetic/
+
+# Model outputs, checkpoints, and large binaries
+models/checkpoints/
+models/*.pt
+models/*.pth
+models/*.ckpt
+
+# MLOps and experiment tracking
+mlops/mlruns/
+mlruns/
+
+# Results and simulation outputs
+results/
+results/simulations/
+results/plots/
+results/experiments/
+
+# Digital twin / SUMO caches
+digital-twin/__pycache__/
+digital-twin/sumo/
+
+# Example caches
+examples/__pycache__/
+page_modules/__pycache__/
+pages/__pycache__/
+
+# Shareable binary assets
+share/
+
+# Logs and runtime state
+logs/
+*.log
+tmp/
+temp/
+
+# Docker / infra
+.env.local
+.env.production
+docker-compose.override.yml
+docker-compose.*.yml
+infrastructure/**/secrets/
+
+# Terraform
+.terraform/
+terraform.tfstate*
+
+# OS generated files
+ehthumbs.db
+Icon?
+
+# Compiled extensions
+*.pyd
+
+# pipenv
+Pipfile.lock
+
+# coverage
+htmlcov/
+coverage.xml
+
+# mypy
+.mypy_cache/
+
+# profiling
+prof/
+
+# End of file
